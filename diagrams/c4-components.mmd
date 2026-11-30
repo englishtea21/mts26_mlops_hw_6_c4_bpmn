@@ -1,0 +1,27 @@
+---
+title: C4 - Компоненты - ML-сервис
+---
+flowchart TB
+    subgraph inference["ML-сервис"]
+        api["API инференса (FastAPI)"]
+        prep["Подготовка изображений (OpenCV)"]
+        loader["Загрузчик моделей (MLflow Client)"]
+        liveness["Проверка живости (ONNX Runtime)"]
+        matcher["Сравнение лиц (ONNX Runtime)"]
+        response["Сборка оценок и версий моделей"]
+
+        api -->|"ID фото паспорта и селфи"| prep
+        api -->|"Запрашивает модели из реестра"| loader
+        prep -->|"Кадры селфи"| liveness
+        prep -->|"Портрет паспорта и кадр селфи"| matcher
+        loader -->|"Модель и её версия"| liveness
+        loader -->|"Модель и её версия"| matcher
+        liveness -->|"liveness_score и версия"| response
+        matcher -->|"face_match_score и версия"| response
+    end
+
+    classDef component fill:#e7f2fc,color:#172a43,stroke:#4983b8
+    classDef model fill:#1168bd,color:#fff,stroke:#0c5399
+    style inference fill:#f8fafc,stroke:#94a3b8,color:#172a43
+    class api,prep,loader,response component
+    class liveness,matcher model
