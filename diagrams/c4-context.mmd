@@ -1,0 +1,20 @@
+---
+title: C4 - Контекст - Подтверждение личности для Claude Code
+---
+flowchart TB
+    applicant["Пользователь Claude Code"]
+    persona["Верификация Persona"]
+    anthropic["Доступ к Claude Code (Anthropic)"]
+    quality["Контур оценки ML Persona"]
+
+    applicant -->|"Передаёт фото паспорта и живое селфи"| persona
+    anthropic -->|"Ссылка на проверку и её результат"| applicant
+    persona -->|"Передаёт статус проверки"| anthropic
+    quality -->|"Публикует версии моделей и читает метрики"| persona
+
+    classDef primary fill:#1168bd,color:#fff,stroke:#0c5399
+    classDef actor fill:#08427b,color:#fff,stroke:#073b6f
+    classDef external fill:#edf0f4,color:#202936,stroke:#6f7a8a
+    class persona primary
+    class applicant actor
+    class anthropic,quality external
