@@ -1,0 +1,35 @@
+---
+title: C4 - Контейнеры - Верификация Persona для Claude Code
+---
+flowchart TB
+    applicant["Пользователь Claude Code"]
+    anthropic["Доступ к Claude Code (Anthropic)"]
+    quality["Контур оценки ML Persona"]
+
+    subgraph persona["Верификация Persona"]
+        verification["Сервис верификации (FastAPI)"]
+        inference["ML-сервис (ONNX Runtime)"]
+        registry[("Реестр моделей (MLflow)")]
+        attempts[("Хранилище попыток (PostgreSQL)")]
+        media[("Хранилище материалов (S3 API)")]
+    end
+
+    applicant -->|"Фото паспорта и живое селфи"| verification
+    verification -->|"Webhook с ID заявки и статусом"| anthropic
+    verification -->|"Запрашивает оценки по ID материалов"| inference
+    verification -->|"Пишет статус, оценки и версии"| attempts
+    verification -->|"Сохраняет фото и селфи"| media
+    inference -->|"Читает фото и кадры селфи"| media
+    inference -->|"Загружает модели"| registry
+    quality -->|"Публикует версии моделей"| registry
+    quality -->|"Читает сводку попыток"| verification
+
+    style persona fill:#f8fafc,stroke:#94a3b8,color:#172a43
+    classDef service fill:#1168bd,color:#fff,stroke:#0c5399
+    classDef actor fill:#08427b,color:#fff,stroke:#073b6f
+    classDef store fill:#e7f2fc,color:#172a43,stroke:#4983b8
+    classDef external fill:#edf0f4,color:#202936,stroke:#6f7a8a
+    class applicant actor
+    class anthropic,quality external
+    class verification,inference service
+    class media,attempts,registry store
