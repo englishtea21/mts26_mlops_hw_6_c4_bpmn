@@ -16,7 +16,7 @@ flowchart TB
 
     applicant -->|"Фото паспорта и живое селфи"| verification
     verification -->|"Webhook с ID заявки и статусом"| anthropic
-    verification -->|"Запрашивает оценки по ID материалов"| inference
+    verification -->|"Передаёт ID материалов, получает две оценки и версии"| inference
     verification -->|"Пишет статус, оценки и версии"| attempts
     verification -->|"Сохраняет фото и селфи"| media
     inference -->|"Читает фото и кадры селфи"| media

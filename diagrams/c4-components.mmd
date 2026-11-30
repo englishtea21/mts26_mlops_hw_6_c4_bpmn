@@ -8,7 +8,7 @@ flowchart TB
         loader["Загрузчик моделей (MLflow Client)"]
         liveness["Проверка живости (ONNX Runtime)"]
         matcher["Сравнение лиц (ONNX Runtime)"]
-        response["Сборка оценок и версий моделей"]
+        response["Ответ сервису верификации"]
 
         api -->|"ID фото паспорта и селфи"| prep
         api -->|"Запрашивает модели из реестра"| loader

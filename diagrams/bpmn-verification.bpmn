@@ -112,7 +112,7 @@
     <bpmn:sequenceFlow id="Flow_P8" sourceRef="Task_Log" targetRef="Task_PersonaStatus" />
     <bpmn:sequenceFlow id="Flow_P9" sourceRef="Task_PersonaStatus" targetRef="End_Persona" />
     <bpmn:textAnnotation id="Note_Quality">
-      <bpmn:text>Качество моделей оценивают на отдельной размеченной выборке.</bpmn:text>
+      <bpmn:text>Контрольная выборка включает живые селфи, имитации и пары лиц одного и разных людей.</bpmn:text>
     </bpmn:textAnnotation>
     <bpmn:association id="Association_Quality" sourceRef="Task_Log" targetRef="Note_Quality" />
   </bpmn:process>

@@ -1,0 +1,457 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="24 3 1887 906" width="1887" height="906" role="img">
+  <title>BPMN · Подтверждение личности для Claude Code</title>
+  <rect x="24" y="3" width="1887" height="906" fill="white" />
+  <text x="40" y="38" style="font: bold 23px Arial, sans-serif; fill: #22242a">BPMN · Подтверждение личности для Claude Code</text>
+  <g id="Pool_Applicant" transform="translate(40.0 56.0)">
+    <rect x="0" y="0" width="1855" height="145" rx="0" ry="0" style="stroke-linecap: round; stroke-linejoin: round; stroke: rgb(34, 36, 42); stroke-width: 1.5px; fill: white; fill-opacity: 0.95;" />
+    <path style="fill: none; stroke-linecap: round; stroke-linejoin: round; stroke: rgb(34, 36, 42); stroke-width: 1.5px;" d="M30,0L30,145" />
+    <g transform="translate(0 145.0) rotate(-90)">
+      <text style="font: 12px Arial, sans-serif; fill: #22242a" text-anchor="middle">
+        <tspan x="72.5" y="11.0">Пользователь Claude</tspan>
+        <tspan x="72.5" y="25.0">Code</tspan>
+      </text>
+    </g>
+  </g>
+  <g id="Pool_Persona" transform="translate(40.0 265.0)">
+    <rect x="0" y="0" width="1855" height="425" rx="0" ry="0" style="stroke-linecap: round; stroke-linejoin: round; stroke: rgb(34, 36, 42); stroke-width: 1.5px; fill: white; fill-opacity: 0.95;" />
+    <path style="fill: none; stroke-linecap: round; stroke-linejoin: round; stroke: rgb(34, 36, 42); stroke-width: 1.5px;" d="M30,0L30,425" />
+    <g transform="translate(0 425.0) rotate(-90)">
+      <text style="font: 12px Arial, sans-serif; fill: #22242a" text-anchor="middle">
+        <tspan x="212.5" y="18.0">Persona</tspan>
+      </text>
+    </g>
+  </g>
+  <g id="Lane_Inference" transform="translate(70.0 542.0)">
+    <rect x="0" y="0" width="1825" height="148" rx="0" ry="0" style="stroke-linecap: round; stroke-linejoin: round; stroke: rgb(34, 36, 42); stroke-width: 1.5px; fill: white; fill-opacity: 0.25;" />
+    <g transform="translate(0 148.0) rotate(-90)">
+      <text style="font: 12px Arial, sans-serif; fill: #22242a" text-anchor="middle">
+        <tspan x="74.0" y="18.0">ML-сервис</tspan>
+      </text>
+    </g>
+  </g>
+  <g id="Lane_Verification" transform="translate(70.0 265.0)">
+    <rect x="0" y="0" width="1825" height="277" rx="0" ry="0" style="stroke-linecap: round; stroke-linejoin: round; stroke: rgb(34, 36, 42); stroke-width: 1.5px; fill: white; fill-opacity: 0.25;" />
+    <g transform="translate(0 277.0) rotate(-90)">
+      <text style="font: 12px Arial, sans-serif; fill: #22242a" text-anchor="middle">
+        <tspan x="138.5" y="18.0">Сервис верификации</tspan>
+      </text>
+    </g>
+  </g>
+  <g id="Pool_Anthropic" transform="translate(40.0 755.0)">
+    <rect x="0" y="0" width="1855" height="138" rx="0" ry="0" style="stroke-linecap: round; stroke-linejoin: round; stroke: rgb(34, 36, 42); stroke-width: 1.5px; fill: white; fill-opacity: 0.95;" />
+    <path style="fill: none; stroke-linecap: round; stroke-linejoin: round; stroke: rgb(34, 36, 42); stroke-width: 1.5px;" d="M30,0L30,138" />
+    <g transform="translate(0 138.0) rotate(-90)">
+      <text style="font: 12px Arial, sans-serif; fill: #22242a" text-anchor="middle">
+        <tspan x="69.0" y="18.0">Anthropic</tspan>
+      </text>
+    </g>
+  </g>
+  <g id="Flow_U1">
+    <defs>
+      <marker id="marker-0i75mrf0c01rp6utklvrr432p" viewBox="0 0 20 20" refX="11" refY="10" markerWidth="10" markerHeight="10" orient="auto">
+        <path d="M 1 5 L 11 10 L 1 15 Z" style="stroke-linecap: round; stroke-linejoin: round; stroke: rgb(34, 36, 42); stroke-width: 1px; fill: rgb(34, 36, 42);" />
+      </marker>
+    </defs>
+    <path data-corner-radius="5" style="fill: none; stroke-linecap: round; stroke-linejoin: round; stroke: rgb(34, 36, 42); stroke-width: 2px; marker-end: url('#marker-0i75mrf0c01rp6utklvrr432p');" d="M218,135 L340,135" />
+  </g>
+  <g id="Flow_U2">
+    <defs>
+      <marker id="marker-8kcagpqtaoqrhu8xhatsbc0jm" viewBox="0 0 20 20" refX="11" refY="10" markerWidth="10" markerHeight="10" orient="auto">
+        <path d="M 1 5 L 11 10 L 1 15 Z" style="stroke-linecap: round; stroke-linejoin: round; stroke: rgb(34, 36, 42); stroke-width: 1px; fill: rgb(34, 36, 42);" />
+      </marker>
+    </defs>
+    <path data-corner-radius="5" style="fill: none; stroke-linecap: round; stroke-linejoin: round; stroke: rgb(34, 36, 42); stroke-width: 2px; marker-end: url('#marker-8kcagpqtaoqrhu8xhatsbc0jm');" d="M510,135 L1752,135" />
+  </g>
+  <g id="Flow_U3">
+    <defs>
+      <marker id="marker-0za31vkglw6oz9aujf7yyaav5" viewBox="0 0 20 20" refX="11" refY="10" markerWidth="10" markerHeight="10" orient="auto">
+        <path d="M 1 5 L 11 10 L 1 15 Z" style="stroke-linecap: round; stroke-linejoin: round; stroke: rgb(34, 36, 42); stroke-width: 1px; fill: rgb(34, 36, 42);" />
+      </marker>
+    </defs>
+    <path data-corner-radius="5" style="fill: none; stroke-linecap: round; stroke-linejoin: round; stroke: rgb(34, 36, 42); stroke-width: 2px; marker-end: url('#marker-0za31vkglw6oz9aujf7yyaav5');" d="M1788,135 L1822,135" />
+  </g>
+  <g id="Flow_P1">
+    <defs>
+      <marker id="marker-5bgu5jykz52d0hwmq0bjrv6eg" viewBox="0 0 20 20" refX="11" refY="10" markerWidth="10" markerHeight="10" orient="auto">
+        <path d="M 1 5 L 11 10 L 1 15 Z" style="stroke-linecap: round; stroke-linejoin: round; stroke: rgb(34, 36, 42); stroke-width: 1px; fill: rgb(34, 36, 42);" />
+      </marker>
+    </defs>
+    <path data-corner-radius="5" style="fill: none; stroke-linecap: round; stroke-linejoin: round; stroke: rgb(34, 36, 42); stroke-width: 2px; marker-end: url('#marker-5bgu5jykz52d0hwmq0bjrv6eg');" d="M443,407 L473,407" />
+  </g>
+  <g id="Flow_P2">
+    <defs>
+      <marker id="marker-9ktg7ertd0ahe36mo43oj7ln4" viewBox="0 0 20 20" refX="11" refY="10" markerWidth="10" markerHeight="10" orient="auto">
+        <path d="M 1 5 L 11 10 L 1 15 Z" style="stroke-linecap: round; stroke-linejoin: round; stroke: rgb(34, 36, 42); stroke-width: 1px; fill: rgb(34, 36, 42);" />
+      </marker>
+    </defs>
+    <path data-corner-radius="5" style="fill: none; stroke-linecap: round; stroke-linejoin: round; stroke: rgb(34, 36, 42); stroke-width: 2px; marker-end: url('#marker-9ktg7ertd0ahe36mo43oj7ln4');" d="M617,407 L635,407 L635,610 L650,610" />
+  </g>
+  <g id="Flow_P3">
+    <defs>
+      <marker id="marker-bysvfrk4iww9mmp94110869yn" viewBox="0 0 20 20" refX="11" refY="10" markerWidth="10" markerHeight="10" orient="auto">
+        <path d="M 1 5 L 11 10 L 1 15 Z" style="stroke-linecap: round; stroke-linejoin: round; stroke: rgb(34, 36, 42); stroke-width: 1px; fill: rgb(34, 36, 42);" />
+      </marker>
+    </defs>
+    <path data-corner-radius="5" style="fill: none; stroke-linecap: round; stroke-linejoin: round; stroke: rgb(34, 36, 42); stroke-width: 2px; marker-end: url('#marker-bysvfrk4iww9mmp94110869yn');" d="M805,610 L827,610 L827,407 L850,407" />
+  </g>
+  <g id="Flow_Reject">
+    <defs>
+      <marker id="marker-54q3wew25ol5bfpic1w9cm1nr" viewBox="0 0 20 20" refX="11" refY="10" markerWidth="10" markerHeight="10" orient="auto">
+        <path d="M 1 5 L 11 10 L 1 15 Z" style="stroke-linecap: round; stroke-linejoin: round; stroke: rgb(34, 36, 42); stroke-width: 1px; fill: rgb(34, 36, 42);" />
+      </marker>
+    </defs>
+    <path data-corner-radius="5" style="fill: none; stroke-linecap: round; stroke-linejoin: round; stroke: rgb(34, 36, 42); stroke-width: 2px; marker-end: url('#marker-54q3wew25ol5bfpic1w9cm1nr');" d="M875,382 L875,331 L1080,331" />
+  </g>
+  <text style="font: 12px Arial, sans-serif; fill: #22242a" text-anchor="middle">
+    <tspan x="977.5" y="306.0">Паспорт отклонён или</tspan>
+    <tspan x="977.5" y="320.0">оценка ниже порога</tspan>
+  </text>
+  <g id="Flow_Approve">
+    <defs>
+      <marker id="marker-00mri356opdamsutxr9jsuexe" viewBox="0 0 20 20" refX="11" refY="10" markerWidth="10" markerHeight="10" orient="auto">
+        <path d="M 1 5 L 11 10 L 1 15 Z" style="stroke-linecap: round; stroke-linejoin: round; stroke: rgb(34, 36, 42); stroke-width: 1px; fill: rgb(34, 36, 42);" />
+      </marker>
+    </defs>
+    <path data-corner-radius="5" style="fill: none; stroke-linecap: round; stroke-linejoin: round; stroke: rgb(34, 36, 42); stroke-width: 2px; marker-end: url('#marker-00mri356opdamsutxr9jsuexe');" d="M900,407 L1080,407" />
+  </g>
+  <text style="font: 12px Arial, sans-serif; fill: #22242a" text-anchor="middle">
+    <tspan x="991.0" y="386.0">Паспорт принят, обе оценки</tspan>
+    <tspan x="991.0" y="400.0">достигли порогов</tspan>
+  </text>
+  <g id="Flow_Retry">
+    <defs>
+      <marker id="marker-a7wkni4e2wlce541d17rti01k" viewBox="0 0 20 20" refX="11" refY="10" markerWidth="10" markerHeight="10" orient="auto">
+        <path d="M 1 5 L 11 10 L 1 15 Z" style="stroke-linecap: round; stroke-linejoin: round; stroke: rgb(34, 36, 42); stroke-width: 1px; fill: rgb(34, 36, 42);" />
+      </marker>
+    </defs>
+    <path data-corner-radius="5" style="fill: none; stroke-linecap: round; stroke-linejoin: round; stroke: rgb(34, 36, 42); stroke-width: 2px; marker-end: url('#marker-a7wkni4e2wlce541d17rti01k');" d="M875,432 L875,483 L1080,483" />
+    <path d="M870.0,441.0 l10,7" stroke="#22242a" fill="none" />
+  </g>
+  <text style="font: 12px Arial, sans-serif; fill: #22242a" text-anchor="middle">
+    <tspan x="977.5" y="456.0">Сбой ML или непригодный</tspan>
+    <tspan x="977.5" y="470.0">снимок</tspan>
+  </text>
+  <g id="Flow_P4">
+    <defs>
+      <marker id="marker-98aa08dkhtqv1ve7m3i8eh60y" viewBox="0 0 20 20" refX="11" refY="10" markerWidth="10" markerHeight="10" orient="auto">
+        <path d="M 1 5 L 11 10 L 1 15 Z" style="stroke-linecap: round; stroke-linejoin: round; stroke: rgb(34, 36, 42); stroke-width: 1px; fill: rgb(34, 36, 42);" />
+      </marker>
+    </defs>
+    <path data-corner-radius="5" style="fill: none; stroke-linecap: round; stroke-linejoin: round; stroke: rgb(34, 36, 42); stroke-width: 2px; marker-end: url('#marker-98aa08dkhtqv1ve7m3i8eh60y');" d="M1230,331 L1300,331 L1300,382" />
+  </g>
+  <g id="Flow_P5">
+    <defs>
+      <marker id="marker-726gw0fnl7siqikd6dpohe1gl" viewBox="0 0 20 20" refX="11" refY="10" markerWidth="10" markerHeight="10" orient="auto">
+        <path d="M 1 5 L 11 10 L 1 15 Z" style="stroke-linecap: round; stroke-linejoin: round; stroke: rgb(34, 36, 42); stroke-width: 1px; fill: rgb(34, 36, 42);" />
+      </marker>
+    </defs>
+    <path data-corner-radius="5" style="fill: none; stroke-linecap: round; stroke-linejoin: round; stroke: rgb(34, 36, 42); stroke-width: 2px; marker-end: url('#marker-726gw0fnl7siqikd6dpohe1gl');" d="M1230,407 L1275,407" />
+  </g>
+  <g id="Flow_P6">
+    <defs>
+      <marker id="marker-a0rks4z7st4wnm4hmnb1fx4f7" viewBox="0 0 20 20" refX="11" refY="10" markerWidth="10" markerHeight="10" orient="auto">
+        <path d="M 1 5 L 11 10 L 1 15 Z" style="stroke-linecap: round; stroke-linejoin: round; stroke: rgb(34, 36, 42); stroke-width: 1px; fill: rgb(34, 36, 42);" />
+      </marker>
+    </defs>
+    <path data-corner-radius="5" style="fill: none; stroke-linecap: round; stroke-linejoin: round; stroke: rgb(34, 36, 42); stroke-width: 2px; marker-end: url('#marker-a0rks4z7st4wnm4hmnb1fx4f7');" d="M1230,483 L1300,483 L1300,432" />
+  </g>
+  <g id="Flow_P7">
+    <defs>
+      <marker id="marker-304ilg2e0bzk9v1vjsqyjau5f" viewBox="0 0 20 20" refX="11" refY="10" markerWidth="10" markerHeight="10" orient="auto">
+        <path d="M 1 5 L 11 10 L 1 15 Z" style="stroke-linecap: round; stroke-linejoin: round; stroke: rgb(34, 36, 42); stroke-width: 1px; fill: rgb(34, 36, 42);" />
+      </marker>
+    </defs>
+    <path data-corner-radius="5" style="fill: none; stroke-linecap: round; stroke-linejoin: round; stroke: rgb(34, 36, 42); stroke-width: 2px; marker-end: url('#marker-304ilg2e0bzk9v1vjsqyjau5f');" d="M1325,407 L1351,407" />
+  </g>
+  <g id="Flow_P8">
+    <defs>
+      <marker id="marker-3jz0usxg6ev8iolech59i8frw" viewBox="0 0 20 20" refX="11" refY="10" markerWidth="10" markerHeight="10" orient="auto">
+        <path d="M 1 5 L 11 10 L 1 15 Z" style="stroke-linecap: round; stroke-linejoin: round; stroke: rgb(34, 36, 42); stroke-width: 1px; fill: rgb(34, 36, 42);" />
+      </marker>
+    </defs>
+    <path data-corner-radius="5" style="fill: none; stroke-linecap: round; stroke-linejoin: round; stroke: rgb(34, 36, 42); stroke-width: 2px; marker-end: url('#marker-3jz0usxg6ev8iolech59i8frw');" d="M1487,407 L1513,407" />
+  </g>
+  <g id="Flow_P9">
+    <defs>
+      <marker id="marker-3x6a9gxjf0314c038lr6vuesh" viewBox="0 0 20 20" refX="11" refY="10" markerWidth="10" markerHeight="10" orient="auto">
+        <path d="M 1 5 L 11 10 L 1 15 Z" style="stroke-linecap: round; stroke-linejoin: round; stroke: rgb(34, 36, 42); stroke-width: 1px; fill: rgb(34, 36, 42);" />
+      </marker>
+    </defs>
+    <path data-corner-radius="5" style="fill: none; stroke-linecap: round; stroke-linejoin: round; stroke: rgb(34, 36, 42); stroke-width: 2px; marker-end: url('#marker-3x6a9gxjf0314c038lr6vuesh');" d="M1637,407 L1672,407" />
+  </g>
+  <g id="Association_Quality">
+    <path data-corner-radius="5" style="fill: none; stroke-linecap: round; stroke-linejoin: round; stroke: rgb(34, 36, 42); stroke-width: 2px; stroke-dasharray: 0, 5;" d="M1419,442 L1419,470" />
+  </g>
+  <g id="Flow_A1">
+    <defs>
+      <marker id="marker-4n3fg56r50omiq9o8ldlgvtaa" viewBox="0 0 20 20" refX="11" refY="10" markerWidth="10" markerHeight="10" orient="auto">
+        <path d="M 1 5 L 11 10 L 1 15 Z" style="stroke-linecap: round; stroke-linejoin: round; stroke: rgb(34, 36, 42); stroke-width: 1px; fill: rgb(34, 36, 42);" />
+      </marker>
+    </defs>
+    <path data-corner-radius="5" style="fill: none; stroke-linecap: round; stroke-linejoin: round; stroke: rgb(34, 36, 42); stroke-width: 2px; marker-end: url('#marker-4n3fg56r50omiq9o8ldlgvtaa');" d="M125,813 L196,813" />
+  </g>
+  <g id="Flow_A2">
+    <defs>
+      <marker id="marker-8b9c3abztyg5xxhev0li0furi" viewBox="0 0 20 20" refX="11" refY="10" markerWidth="10" markerHeight="10" orient="auto">
+        <path d="M 1 5 L 11 10 L 1 15 Z" style="stroke-linecap: round; stroke-linejoin: round; stroke: rgb(34, 36, 42); stroke-width: 1px; fill: rgb(34, 36, 42);" />
+      </marker>
+    </defs>
+    <path data-corner-radius="5" style="fill: none; stroke-linecap: round; stroke-linejoin: round; stroke: rgb(34, 36, 42); stroke-width: 2px; marker-end: url('#marker-8b9c3abztyg5xxhev0li0furi');" d="M324,813 L1442,813" />
+  </g>
+  <g id="Flow_A3">
+    <defs>
+      <marker id="marker-1fhipiecerza6zy1ps0z7d39z" viewBox="0 0 20 20" refX="11" refY="10" markerWidth="10" markerHeight="10" orient="auto">
+        <path d="M 1 5 L 11 10 L 1 15 Z" style="stroke-linecap: round; stroke-linejoin: round; stroke: rgb(34, 36, 42); stroke-width: 1px; fill: rgb(34, 36, 42);" />
+      </marker>
+    </defs>
+    <path data-corner-radius="5" style="fill: none; stroke-linecap: round; stroke-linejoin: round; stroke: rgb(34, 36, 42); stroke-width: 2px; marker-end: url('#marker-1fhipiecerza6zy1ps0z7d39z');" d="M1478,813 L1548,813" />
+  </g>
+  <g id="Flow_A4">
+    <defs>
+      <marker id="marker-evl4yyweg1fnlwp34zlynqttn" viewBox="0 0 20 20" refX="11" refY="10" markerWidth="10" markerHeight="10" orient="auto">
+        <path d="M 1 5 L 11 10 L 1 15 Z" style="stroke-linecap: round; stroke-linejoin: round; stroke: rgb(34, 36, 42); stroke-width: 1px; fill: rgb(34, 36, 42);" />
+      </marker>
+    </defs>
+    <path data-corner-radius="5" style="fill: none; stroke-linecap: round; stroke-linejoin: round; stroke: rgb(34, 36, 42); stroke-width: 2px; marker-end: url('#marker-evl4yyweg1fnlwp34zlynqttn');" d="M1651,813 L1685,813" />
+  </g>
+  <g id="Flow_A5">
+    <defs>
+      <marker id="marker-2rxqa9f19vhevft8qyvhv9m5e" viewBox="0 0 20 20" refX="11" refY="10" markerWidth="10" markerHeight="10" orient="auto">
+        <path d="M 1 5 L 11 10 L 1 15 Z" style="stroke-linecap: round; stroke-linejoin: round; stroke: rgb(34, 36, 42); stroke-width: 1px; fill: rgb(34, 36, 42);" />
+      </marker>
+    </defs>
+    <path data-corner-radius="5" style="fill: none; stroke-linecap: round; stroke-linejoin: round; stroke: rgb(34, 36, 42); stroke-width: 2px; marker-end: url('#marker-2rxqa9f19vhevft8qyvhv9m5e');" d="M1775,813 L1834,813" />
+  </g>
+  <g id="MessageFlow_Request">
+    <defs>
+      <marker id="marker-e4m1u6m7bj0akpb8h2qz0z23c" viewBox="0 0 20 20" refX="8.5" refY="5" markerWidth="20" markerHeight="20" orient="auto">
+        <path d="m 1 5 l 0 -3 l 7 3 l -7 3 z" style="stroke-linecap: round; stroke-linejoin: round; stroke: rgb(34, 36, 42); stroke-width: 1px; fill: white; stroke-dasharray: 10000, 1;" />
+      </marker>
+      <marker id="marker-4ru7e5zyb5izryymocxw0d652" viewBox="0 0 20 20" refX="6" refY="6" markerWidth="20" markerHeight="20" orient="auto">
+        <circle cx="6" cy="6" r="3.5" style="stroke-linecap: round; stroke-linejoin: round; stroke: rgb(34, 36, 42); stroke-width: 1px; fill: white; stroke-dasharray: 10000, 1;" />
+      </marker>
+    </defs>
+    <path data-corner-radius="5" style="fill: none; stroke-linecap: round; stroke-linejoin: round; stroke: rgb(34, 36, 42); stroke-width: 1.5px; marker-end: url('#marker-e4m1u6m7bj0akpb8h2qz0z23c'); marker-start: url('#marker-4ru7e5zyb5izryymocxw0d652'); stroke-dasharray: 10, 11;" d="M200,778 L200,153" />
+  </g>
+  <text style="font: 12px Arial, sans-serif; fill: #22242a" text-anchor="start">
+    <tspan x="210.0" y="228">Запрос на проверку и</tspan>
+    <tspan x="210.0" y="242">ссылка</tspan>
+  </text>
+  <g id="MessageFlow_Media">
+    <defs>
+      <marker id="marker-2eht5uojw28ws6mqbtdgg6igo" viewBox="0 0 20 20" refX="8.5" refY="5" markerWidth="20" markerHeight="20" orient="auto">
+        <path d="m 1 5 l 0 -3 l 7 3 l -7 3 z" style="stroke-linecap: round; stroke-linejoin: round; stroke: rgb(34, 36, 42); stroke-width: 1px; fill: white; stroke-dasharray: 10000, 1;" />
+      </marker>
+      <marker id="marker-30mboh15h03ne9wosk2mj78px" viewBox="0 0 20 20" refX="6" refY="6" markerWidth="20" markerHeight="20" orient="auto">
+        <circle cx="6" cy="6" r="3.5" style="stroke-linecap: round; stroke-linejoin: round; stroke: rgb(34, 36, 42); stroke-width: 1px; fill: white; stroke-dasharray: 10000, 1;" />
+      </marker>
+    </defs>
+    <path data-corner-radius="5" style="fill: none; stroke-linecap: round; stroke-linejoin: round; stroke: rgb(34, 36, 42); stroke-width: 1.5px; marker-end: url('#marker-2eht5uojw28ws6mqbtdgg6igo'); marker-start: url('#marker-30mboh15h03ne9wosk2mj78px'); stroke-dasharray: 10, 11;" d="M425,172 L425,389" />
+  </g>
+  <text style="font: 12px Arial, sans-serif; fill: #22242a" text-anchor="start">
+    <tspan x="435.0" y="228">Фото паспорта и живое</tspan>
+    <tspan x="435.0" y="242">селфи</tspan>
+  </text>
+  <g id="MessageFlow_PersonaStatus">
+    <defs>
+      <marker id="marker-4fto746mer1c5vs1evtg2wfii" viewBox="0 0 20 20" refX="8.5" refY="5" markerWidth="20" markerHeight="20" orient="auto">
+        <path d="m 1 5 l 0 -3 l 7 3 l -7 3 z" style="stroke-linecap: round; stroke-linejoin: round; stroke: rgb(34, 36, 42); stroke-width: 1px; fill: white; stroke-dasharray: 10000, 1;" />
+      </marker>
+      <marker id="marker-11p8n4w31ubkipfi0fzf89qt0" viewBox="0 0 20 20" refX="6" refY="6" markerWidth="20" markerHeight="20" orient="auto">
+        <circle cx="6" cy="6" r="3.5" style="stroke-linecap: round; stroke-linejoin: round; stroke: rgb(34, 36, 42); stroke-width: 1px; fill: white; stroke-dasharray: 10000, 1;" />
+      </marker>
+    </defs>
+    <path data-corner-radius="5" style="fill: none; stroke-linecap: round; stroke-linejoin: round; stroke: rgb(34, 36, 42); stroke-width: 1.5px; marker-end: url('#marker-4fto746mer1c5vs1evtg2wfii'); marker-start: url('#marker-11p8n4w31ubkipfi0fzf89qt0'); stroke-dasharray: 10, 11;" d="M1575,442 L1575,619 L1460,619 L1460,795" />
+  </g>
+  <text style="font: 12px Arial, sans-serif; fill: #22242a" text-anchor="start">
+    <tspan x="1470.0" y="716">ID заявки и статус</tspan>
+  </text>
+  <g id="MessageFlow_UserStatus">
+    <defs>
+      <marker id="marker-5qt8bafoqwqxcdib20phaqe1a" viewBox="0 0 20 20" refX="8.5" refY="5" markerWidth="20" markerHeight="20" orient="auto">
+        <path d="m 1 5 l 0 -3 l 7 3 l -7 3 z" style="stroke-linecap: round; stroke-linejoin: round; stroke: rgb(34, 36, 42); stroke-width: 1px; fill: white; stroke-dasharray: 10000, 1;" />
+      </marker>
+      <marker id="marker-2jspd3g7fk2kbc7ij34ndz6p5" viewBox="0 0 20 20" refX="6" refY="6" markerWidth="20" markerHeight="20" orient="auto">
+        <circle cx="6" cy="6" r="3.5" style="stroke-linecap: round; stroke-linejoin: round; stroke: rgb(34, 36, 42); stroke-width: 1px; fill: white; stroke-dasharray: 10000, 1;" />
+      </marker>
+    </defs>
+    <path data-corner-radius="5" style="fill: none; stroke-linecap: round; stroke-linejoin: round; stroke: rgb(34, 36, 42); stroke-width: 1.5px; marker-end: url('#marker-5qt8bafoqwqxcdib20phaqe1a'); marker-start: url('#marker-2jspd3g7fk2kbc7ij34ndz6p5'); stroke-dasharray: 10, 11;" d="M1770,777 L1770,153" />
+  </g>
+  <text style="font: 12px Arial, sans-serif; fill: #22242a" text-anchor="start">
+    <tspan x="1780.0" y="228">Статус проверки</tspan>
+  </text>
+  <g id="Task_Submit" transform="translate(340.0 98.0)">
+    <rect x="0" y="0" width="170" height="74" rx="10" ry="10" style="stroke-linecap: round; stroke-linejoin: round; stroke: rgb(34, 36, 42); stroke-width: 2px; fill: white; fill-opacity: 0.95;" />
+    <path d="m 5.984999999999999,4.997999999999999 l 0,14 l 21,0 l 0,-14 z l 10.5,6 l 10.5,-6" style="fill: rgb(34, 36, 42); stroke-linecap: round; stroke-linejoin: round; stroke: white; stroke-width: 1px;" />
+    <text style="font: 12px Arial, sans-serif; fill: #22242a" text-anchor="middle">
+      <tspan x="85.0" y="32.0">Сфотографировать</tspan>
+      <tspan x="85.0" y="46.0">паспорт и сделать живое</tspan>
+      <tspan x="85.0" y="60.0">селфи</tspan>
+    </text>
+  </g>
+  <g id="Catch_UserStatus" transform="translate(1752.0 117.0)">
+    <circle cx="18" cy="18" r="18" style="stroke-linecap: round; stroke-linejoin: round; stroke: rgb(34, 36, 42); stroke-width: 1.5px; fill: white; fill-opacity: 0.95;" />
+    <circle cx="18" cy="18" r="15" style="stroke-linecap: round; stroke-linejoin: round; stroke: rgb(34, 36, 42); stroke-width: 1.5px; fill: none;" />
+    <path d="m 8.459999999999999,11.34 l 0,12.6 l 18.900000000000002,0 l 0,-12.6 z l 9.450000000000001,5.4 l 9.450000000000001,-5.4" style="fill: white; stroke-linecap: round; stroke-linejoin: round; stroke: rgb(34, 36, 42); stroke-width: 1px;" />
+  </g>
+  <text style="font: 12px Arial, sans-serif; fill: #22242a" text-anchor="middle">
+    <tspan x="1770.0" y="92.0">Статус</tspan>
+    <tspan x="1770.0" y="106.0">получен</tspan>
+  </text>
+  <g id="End_Applicant" transform="translate(1822.0 117.0)">
+    <circle cx="18" cy="18" r="18" style="stroke-linecap: round; stroke-linejoin: round; stroke: rgb(34, 36, 42); stroke-width: 4px; fill: white; fill-opacity: 0.95;" />
+  </g>
+  <g id="Start_Applicant" transform="translate(182.0 117.0)">
+    <circle cx="18" cy="18" r="18" style="stroke-linecap: round; stroke-linejoin: round; stroke: rgb(34, 36, 42); stroke-width: 2px; fill: white; fill-opacity: 0.95;" />
+    <path d="m 8.459999999999999,11.34 l 0,12.6 l 18.900000000000002,0 l 0,-12.6 z l 9.450000000000001,5.4 l 9.450000000000001,-5.4" style="fill: white; stroke-linecap: round; stroke-linejoin: round; stroke: rgb(34, 36, 42); stroke-width: 1px;" />
+  </g>
+  <text style="font: 12px Arial, sans-serif; fill: #22242a" text-anchor="middle">
+    <tspan x="200.0" y="91.0">Запрошена</tspan>
+    <tspan x="200.0" y="105.0">проверка</tspan>
+  </text>
+  <g id="Start_Media" transform="translate(407.0 389.0)">
+    <circle cx="18" cy="18" r="18" style="stroke-linecap: round; stroke-linejoin: round; stroke: rgb(34, 36, 42); stroke-width: 2px; fill: white; fill-opacity: 0.95;" />
+    <path d="m 8.459999999999999,11.34 l 0,12.6 l 18.900000000000002,0 l 0,-12.6 z l 9.450000000000001,5.4 l 9.450000000000001,-5.4" style="fill: white; stroke-linecap: round; stroke-linejoin: round; stroke: rgb(34, 36, 42); stroke-width: 1px;" />
+  </g>
+  <text style="font: 12px Arial, sans-serif; fill: #22242a" text-anchor="middle">
+    <tspan x="425.0" y="441.0">Материалы</tspan>
+    <tspan x="425.0" y="455.0">получены</tspan>
+  </text>
+  <g id="Task_Document" transform="translate(473.0 371.0)">
+    <rect x="0" y="0" width="144" height="72" rx="10" ry="10" style="stroke-linecap: round; stroke-linejoin: round; stroke: rgb(34, 36, 42); stroke-width: 2px; fill: white; fill-opacity: 0.95;" />
+    <circle cx="5" cy="5" r="5" transform="translate(6, 6)" style="stroke-linecap: round; stroke-linejoin: round; stroke: none; stroke-width: 2px; fill: white;" />
+    <path d="m 12,18 v -1.71335 c 0.352326,-0.0705 0.703932,-0.17838 1.047628,-0.32133 0.344416,-0.14465 0.665822,-0.32133 0.966377,-0.52145 l 1.19431,1.18005 1.567487,-1.57688 -1.195028,-1.18014 c 0.403376,-0.61394 0.683079,-1.29908 0.825447,-2.01824 l 1.622133,-0.01 v -2.2196 l -1.636514,0.01 c -0.07333,-0.35153 -0.178319,-0.70024 -0.323564,-1.04372 -0.145244,-0.34406 -0.321407,-0.6644 -0.522735,-0.96217 l 1.131035,-1.13631 -1.583305,-1.56293 -1.129598,1.13589 c -0.614052,-0.40108 -1.302883,-0.68093 -2.022633,-0.82247 l 0.0093,-1.61852 h -2.241173 l 0.0042,1.63124 c -0.353763,0.0736 -0.705369,0.17977 -1.049785,0.32371 -0.344415,0.14437 -0.665102,0.32092 -0.9635006,0.52046 l -1.1698628,-1.15823 -1.5667691,1.5792 1.1684265,1.15669 c -0.4026573,0.61283 -0.68308,1.29797 -0.8247287,2.01713 l -1.6588041,0.003 v 2.22174 l 1.6724648,-0.006 c 0.073327,0.35077 0.1797598,0.70243 0.3242851,1.04472 0.1452428,0.34448 0.3214064,0.6644 0.5227339,0.96066 l -1.1993431,1.19723 1.5840256,1.56011 1.1964668,-1.19348 c 0.6140517,0.40346 1.3028827,0.68232 2.0233517,0.82331 l 7.19e-4,1.69892 h 2.226848 z m 0.221462,-3.9957 c -1.788948,0.7502 -3.8576,-0.0928 -4.6097055,-1.87438 -0.7521065,-1.78321 0.090598,-3.84627 1.8802645,-4.59604 1.78823,-0.74936 3.856881,0.0929 4.608987,1.87437 0.752106,1.78165 -0.0906,3.84612 -1.879546,4.59605 z" style="fill: white; stroke-linecap: round; stroke-linejoin: round; stroke: rgb(34, 36, 42); stroke-width: 1px;" />
+    <circle cx="5" cy="5" r="5" transform="translate(11, 10)" style="stroke-linecap: round; stroke-linejoin: round; stroke: none; stroke-width: 2px; fill: white;" />
+    <path d="m 17,22 v -1.71335 c 0.352326,-0.0705 0.703932,-0.17838 1.047628,-0.32133 0.344416,-0.14465 0.665822,-0.32133 0.966377,-0.52145 l 1.19431,1.18005 1.567487,-1.57688 -1.195028,-1.18014 c 0.403376,-0.61394 0.683079,-1.29908 0.825447,-2.01824 l 1.622133,-0.01 v -2.2196 l -1.636514,0.01 c -0.07333,-0.35153 -0.178319,-0.70024 -0.323564,-1.04372 -0.145244,-0.34406 -0.321407,-0.6644 -0.522735,-0.96217 l 1.131035,-1.13631 -1.583305,-1.56293 -1.129598,1.13589 c -0.614052,-0.40108 -1.302883,-0.68093 -2.022633,-0.82247 l 0.0093,-1.61852 h -2.241173 l 0.0042,1.63124 c -0.353763,0.0736 -0.705369,0.17977 -1.049785,0.32371 -0.344415,0.14437 -0.665102,0.32092 -0.9635006,0.52046 l -1.1698628,-1.15823 -1.5667691,1.5792 1.1684265,1.15669 c -0.4026573,0.61283 -0.68308,1.29797 -0.8247287,2.01713 l -1.6588041,0.003 v 2.22174 l 1.6724648,-0.006 c 0.073327,0.35077 0.1797598,0.70243 0.3242851,1.04472 0.1452428,0.34448 0.3214064,0.6644 0.5227339,0.96066 l -1.1993431,1.19723 1.5840256,1.56011 1.1964668,-1.19348 c 0.6140517,0.40346 1.3028827,0.68232 2.0233517,0.82331 l 7.19e-4,1.69892 h 2.226848 z m 0.221462,-3.9957 c -1.788948,0.7502 -3.8576,-0.0928 -4.6097055,-1.87438 -0.7521065,-1.78321 0.090598,-3.84627 1.8802645,-4.59604 1.78823,-0.74936 3.856881,0.0929 4.608987,1.87437 0.752106,1.78165 -0.0906,3.84612 -1.879546,4.59605 z" style="fill: white; stroke-linecap: round; stroke-linejoin: round; stroke: rgb(34, 36, 42); stroke-width: 1px;" />
+    <text style="font: 12px Arial, sans-serif; fill: #22242a" text-anchor="middle">
+      <tspan x="72.0" y="38.0">Сохранить материалы</tspan>
+      <tspan x="72.0" y="52.0">и проверить паспорт</tspan>
+    </text>
+  </g>
+  <g id="Task_Inference" transform="translate(650.0 575.0)">
+    <rect x="0" y="0" width="155" height="70" rx="10" ry="10" style="stroke-linecap: round; stroke-linejoin: round; stroke: rgb(34, 36, 42); stroke-width: 2px; fill: white; fill-opacity: 0.95;" />
+    <circle cx="5" cy="5" r="5" transform="translate(6, 6)" style="stroke-linecap: round; stroke-linejoin: round; stroke: none; stroke-width: 2px; fill: white;" />
+    <path d="m 12,18 v -1.71335 c 0.352326,-0.0705 0.703932,-0.17838 1.047628,-0.32133 0.344416,-0.14465 0.665822,-0.32133 0.966377,-0.52145 l 1.19431,1.18005 1.567487,-1.57688 -1.195028,-1.18014 c 0.403376,-0.61394 0.683079,-1.29908 0.825447,-2.01824 l 1.622133,-0.01 v -2.2196 l -1.636514,0.01 c -0.07333,-0.35153 -0.178319,-0.70024 -0.323564,-1.04372 -0.145244,-0.34406 -0.321407,-0.6644 -0.522735,-0.96217 l 1.131035,-1.13631 -1.583305,-1.56293 -1.129598,1.13589 c -0.614052,-0.40108 -1.302883,-0.68093 -2.022633,-0.82247 l 0.0093,-1.61852 h -2.241173 l 0.0042,1.63124 c -0.353763,0.0736 -0.705369,0.17977 -1.049785,0.32371 -0.344415,0.14437 -0.665102,0.32092 -0.9635006,0.52046 l -1.1698628,-1.15823 -1.5667691,1.5792 1.1684265,1.15669 c -0.4026573,0.61283 -0.68308,1.29797 -0.8247287,2.01713 l -1.6588041,0.003 v 2.22174 l 1.6724648,-0.006 c 0.073327,0.35077 0.1797598,0.70243 0.3242851,1.04472 0.1452428,0.34448 0.3214064,0.6644 0.5227339,0.96066 l -1.1993431,1.19723 1.5840256,1.56011 1.1964668,-1.19348 c 0.6140517,0.40346 1.3028827,0.68232 2.0233517,0.82331 l 7.19e-4,1.69892 h 2.226848 z m 0.221462,-3.9957 c -1.788948,0.7502 -3.8576,-0.0928 -4.6097055,-1.87438 -0.7521065,-1.78321 0.090598,-3.84627 1.8802645,-4.59604 1.78823,-0.74936 3.856881,0.0929 4.608987,1.87437 0.752106,1.78165 -0.0906,3.84612 -1.879546,4.59605 z" style="fill: white; stroke-linecap: round; stroke-linejoin: round; stroke: rgb(34, 36, 42); stroke-width: 1px;" />
+    <circle cx="5" cy="5" r="5" transform="translate(11, 10)" style="stroke-linecap: round; stroke-linejoin: round; stroke: none; stroke-width: 2px; fill: white;" />
+    <path d="m 17,22 v -1.71335 c 0.352326,-0.0705 0.703932,-0.17838 1.047628,-0.32133 0.344416,-0.14465 0.665822,-0.32133 0.966377,-0.52145 l 1.19431,1.18005 1.567487,-1.57688 -1.195028,-1.18014 c 0.403376,-0.61394 0.683079,-1.29908 0.825447,-2.01824 l 1.622133,-0.01 v -2.2196 l -1.636514,0.01 c -0.07333,-0.35153 -0.178319,-0.70024 -0.323564,-1.04372 -0.145244,-0.34406 -0.321407,-0.6644 -0.522735,-0.96217 l 1.131035,-1.13631 -1.583305,-1.56293 -1.129598,1.13589 c -0.614052,-0.40108 -1.302883,-0.68093 -2.022633,-0.82247 l 0.0093,-1.61852 h -2.241173 l 0.0042,1.63124 c -0.353763,0.0736 -0.705369,0.17977 -1.049785,0.32371 -0.344415,0.14437 -0.665102,0.32092 -0.9635006,0.52046 l -1.1698628,-1.15823 -1.5667691,1.5792 1.1684265,1.15669 c -0.4026573,0.61283 -0.68308,1.29797 -0.8247287,2.01713 l -1.6588041,0.003 v 2.22174 l 1.6724648,-0.006 c 0.073327,0.35077 0.1797598,0.70243 0.3242851,1.04472 0.1452428,0.34448 0.3214064,0.6644 0.5227339,0.96066 l -1.1993431,1.19723 1.5840256,1.56011 1.1964668,-1.19348 c 0.6140517,0.40346 1.3028827,0.68232 2.0233517,0.82331 l 7.19e-4,1.69892 h 2.226848 z m 0.221462,-3.9957 c -1.788948,0.7502 -3.8576,-0.0928 -4.6097055,-1.87438 -0.7521065,-1.78321 0.090598,-3.84627 1.8802645,-4.59604 1.78823,-0.74936 3.856881,0.0929 4.608987,1.87437 0.752106,1.78165 -0.0906,3.84612 -1.879546,4.59605 z" style="fill: white; stroke-linecap: round; stroke-linejoin: round; stroke: rgb(34, 36, 42); stroke-width: 1px;" />
+    <text style="font: 12px Arial, sans-serif; fill: #22242a" text-anchor="middle">
+      <tspan x="77.5" y="37.0">Проверить живость и</tspan>
+      <tspan x="77.5" y="51.0">сравнить лица</tspan>
+    </text>
+  </g>
+  <g id="Gateway_Result" transform="translate(850.0 382.0)">
+    <polygon points="25,0 50,25 25,50 0,25" style="stroke-linecap: round; stroke-linejoin: round; stroke: rgb(34, 36, 42); stroke-width: 2px; fill: white; fill-opacity: 0.95;" />
+    <path d="m 16,15 7.42857142857143,9.714285714285715 -7.42857142857143,9.714285714285715 3.428571428571429,0 5.714285714285715,-7.464228571428572 5.714285714285715,7.464228571428572 3.428571428571429,0 -7.42857142857143,-9.714285714285715 7.42857142857143,-9.714285714285715 -3.428571428571429,0 -5.714285714285715,7.464228571428572 -5.714285714285715,-7.464228571428572 -3.428571428571429,0 z" style="fill: rgb(34, 36, 42); stroke-linecap: round; stroke-linejoin: round; stroke: rgb(34, 36, 42); stroke-width: 1px;" />
+  </g>
+  <text style="font: 12px Arial, sans-serif; fill: #22242a" text-anchor="middle">
+    <tspan x="875.0" y="371.0">Что показали проверки?</tspan>
+  </text>
+  <g id="Task_Reject" transform="translate(1080.0 300.0)">
+    <rect x="0" y="0" width="150" height="62" rx="10" ry="10" style="stroke-linecap: round; stroke-linejoin: round; stroke: rgb(34, 36, 42); stroke-width: 2px; fill: white; fill-opacity: 0.95;" />
+    <path d="m 8,8 0,12 20,0 0,-12 zm 0,8 l 20,0 m -13,-4 l 0,8" style="fill: white; stroke-linecap: round; stroke-linejoin: round; stroke: rgb(34, 36, 42); stroke-width: 1px;" />
+    <path d="m 8,8 0,4 20,0 0,-4 z" style="fill: rgb(34, 36, 42); stroke-linecap: round; stroke-linejoin: round; stroke: rgb(34, 36, 42); stroke-width: 1px;" />
+    <text style="font: 12px Arial, sans-serif; fill: #22242a" text-anchor="middle">
+      <tspan x="75.0" y="40.0">Отклонить проверку</tspan>
+    </text>
+  </g>
+  <g id="Task_Approve" transform="translate(1080.0 376.0)">
+    <rect x="0" y="0" width="150" height="62" rx="10" ry="10" style="stroke-linecap: round; stroke-linejoin: round; stroke: rgb(34, 36, 42); stroke-width: 2px; fill: white; fill-opacity: 0.95;" />
+    <path d="m 8,8 0,12 20,0 0,-12 zm 0,8 l 20,0 m -13,-4 l 0,8" style="fill: white; stroke-linecap: round; stroke-linejoin: round; stroke: rgb(34, 36, 42); stroke-width: 1px;" />
+    <path d="m 8,8 0,4 20,0 0,-4 z" style="fill: rgb(34, 36, 42); stroke-linecap: round; stroke-linejoin: round; stroke: rgb(34, 36, 42); stroke-width: 1px;" />
+    <text style="font: 12px Arial, sans-serif; fill: #22242a" text-anchor="middle">
+      <tspan x="75.0" y="40.0">Подтвердить личность</tspan>
+    </text>
+  </g>
+  <g id="Task_Retry" transform="translate(1080.0 452.0)">
+    <rect x="0" y="0" width="150" height="62" rx="10" ry="10" style="stroke-linecap: round; stroke-linejoin: round; stroke: rgb(34, 36, 42); stroke-width: 2px; fill: white; fill-opacity: 0.95;" />
+    <path d="m 8,8 0,12 20,0 0,-12 zm 0,8 l 20,0 m -13,-4 l 0,8" style="fill: white; stroke-linecap: round; stroke-linejoin: round; stroke: rgb(34, 36, 42); stroke-width: 1px;" />
+    <path d="m 8,8 0,4 20,0 0,-4 z" style="fill: rgb(34, 36, 42); stroke-linecap: round; stroke-linejoin: round; stroke: rgb(34, 36, 42); stroke-width: 1px;" />
+    <text style="font: 12px Arial, sans-serif; fill: #22242a" text-anchor="middle">
+      <tspan x="75.0" y="33.0">Предложить повторить</tspan>
+      <tspan x="75.0" y="47.0">проверку</tspan>
+    </text>
+  </g>
+  <g id="Gateway_Merge" transform="translate(1275.0 382.0)">
+    <polygon points="25,0 50,25 25,50 0,25" style="stroke-linecap: round; stroke-linejoin: round; stroke: rgb(34, 36, 42); stroke-width: 2px; fill: white; fill-opacity: 0.95;" />
+    <path d="m 16,15 7.42857142857143,9.714285714285715 -7.42857142857143,9.714285714285715 3.428571428571429,0 5.714285714285715,-7.464228571428572 5.714285714285715,7.464228571428572 3.428571428571429,0 -7.42857142857143,-9.714285714285715 7.42857142857143,-9.714285714285715 -3.428571428571429,0 -5.714285714285715,7.464228571428572 -5.714285714285715,-7.464228571428572 -3.428571428571429,0 z" style="fill: rgb(34, 36, 42); stroke-linecap: round; stroke-linejoin: round; stroke: rgb(34, 36, 42); stroke-width: 1px;" />
+  </g>
+  <g id="Task_Log" transform="translate(1351.0 372.0)">
+    <rect x="0" y="0" width="136" height="70" rx="10" ry="10" style="stroke-linecap: round; stroke-linejoin: round; stroke: rgb(34, 36, 42); stroke-width: 2px; fill: white; fill-opacity: 0.95;" />
+    <circle cx="5" cy="5" r="5" transform="translate(6, 6)" style="stroke-linecap: round; stroke-linejoin: round; stroke: none; stroke-width: 2px; fill: white;" />
+    <path d="m 12,18 v -1.71335 c 0.352326,-0.0705 0.703932,-0.17838 1.047628,-0.32133 0.344416,-0.14465 0.665822,-0.32133 0.966377,-0.52145 l 1.19431,1.18005 1.567487,-1.57688 -1.195028,-1.18014 c 0.403376,-0.61394 0.683079,-1.29908 0.825447,-2.01824 l 1.622133,-0.01 v -2.2196 l -1.636514,0.01 c -0.07333,-0.35153 -0.178319,-0.70024 -0.323564,-1.04372 -0.145244,-0.34406 -0.321407,-0.6644 -0.522735,-0.96217 l 1.131035,-1.13631 -1.583305,-1.56293 -1.129598,1.13589 c -0.614052,-0.40108 -1.302883,-0.68093 -2.022633,-0.82247 l 0.0093,-1.61852 h -2.241173 l 0.0042,1.63124 c -0.353763,0.0736 -0.705369,0.17977 -1.049785,0.32371 -0.344415,0.14437 -0.665102,0.32092 -0.9635006,0.52046 l -1.1698628,-1.15823 -1.5667691,1.5792 1.1684265,1.15669 c -0.4026573,0.61283 -0.68308,1.29797 -0.8247287,2.01713 l -1.6588041,0.003 v 2.22174 l 1.6724648,-0.006 c 0.073327,0.35077 0.1797598,0.70243 0.3242851,1.04472 0.1452428,0.34448 0.3214064,0.6644 0.5227339,0.96066 l -1.1993431,1.19723 1.5840256,1.56011 1.1964668,-1.19348 c 0.6140517,0.40346 1.3028827,0.68232 2.0233517,0.82331 l 7.19e-4,1.69892 h 2.226848 z m 0.221462,-3.9957 c -1.788948,0.7502 -3.8576,-0.0928 -4.6097055,-1.87438 -0.7521065,-1.78321 0.090598,-3.84627 1.8802645,-4.59604 1.78823,-0.74936 3.856881,0.0929 4.608987,1.87437 0.752106,1.78165 -0.0906,3.84612 -1.879546,4.59605 z" style="fill: white; stroke-linecap: round; stroke-linejoin: round; stroke: rgb(34, 36, 42); stroke-width: 1px;" />
+    <circle cx="5" cy="5" r="5" transform="translate(11, 10)" style="stroke-linecap: round; stroke-linejoin: round; stroke: none; stroke-width: 2px; fill: white;" />
+    <path d="m 17,22 v -1.71335 c 0.352326,-0.0705 0.703932,-0.17838 1.047628,-0.32133 0.344416,-0.14465 0.665822,-0.32133 0.966377,-0.52145 l 1.19431,1.18005 1.567487,-1.57688 -1.195028,-1.18014 c 0.403376,-0.61394 0.683079,-1.29908 0.825447,-2.01824 l 1.622133,-0.01 v -2.2196 l -1.636514,0.01 c -0.07333,-0.35153 -0.178319,-0.70024 -0.323564,-1.04372 -0.145244,-0.34406 -0.321407,-0.6644 -0.522735,-0.96217 l 1.131035,-1.13631 -1.583305,-1.56293 -1.129598,1.13589 c -0.614052,-0.40108 -1.302883,-0.68093 -2.022633,-0.82247 l 0.0093,-1.61852 h -2.241173 l 0.0042,1.63124 c -0.353763,0.0736 -0.705369,0.17977 -1.049785,0.32371 -0.344415,0.14437 -0.665102,0.32092 -0.9635006,0.52046 l -1.1698628,-1.15823 -1.5667691,1.5792 1.1684265,1.15669 c -0.4026573,0.61283 -0.68308,1.29797 -0.8247287,2.01713 l -1.6588041,0.003 v 2.22174 l 1.6724648,-0.006 c 0.073327,0.35077 0.1797598,0.70243 0.3242851,1.04472 0.1452428,0.34448 0.3214064,0.6644 0.5227339,0.96066 l -1.1993431,1.19723 1.5840256,1.56011 1.1964668,-1.19348 c 0.6140517,0.40346 1.3028827,0.68232 2.0233517,0.82331 l 7.19e-4,1.69892 h 2.226848 z m 0.221462,-3.9957 c -1.788948,0.7502 -3.8576,-0.0928 -4.6097055,-1.87438 -0.7521065,-1.78321 0.090598,-3.84627 1.8802645,-4.59604 1.78823,-0.74936 3.856881,0.0929 4.608987,1.87437 0.752106,1.78165 -0.0906,3.84612 -1.879546,4.59605 z" style="fill: white; stroke-linecap: round; stroke-linejoin: round; stroke: rgb(34, 36, 42); stroke-width: 1px;" />
+    <text style="font: 12px Arial, sans-serif; fill: #22242a" text-anchor="middle">
+      <tspan x="68.0" y="37.0">Записать статус и</tspan>
+      <tspan x="68.0" y="51.0">версии моделей</tspan>
+    </text>
+  </g>
+  <g id="Task_PersonaStatus" transform="translate(1513.0 372.0)">
+    <rect x="0" y="0" width="124" height="70" rx="10" ry="10" style="stroke-linecap: round; stroke-linejoin: round; stroke: rgb(34, 36, 42); stroke-width: 2px; fill: white; fill-opacity: 0.95;" />
+    <path d="m 5.984999999999999,4.997999999999999 l 0,14 l 21,0 l 0,-14 z l 10.5,6 l 10.5,-6" style="fill: rgb(34, 36, 42); stroke-linecap: round; stroke-linejoin: round; stroke: white; stroke-width: 1px;" />
+    <text style="font: 12px Arial, sans-serif; fill: #22242a" text-anchor="middle">
+      <tspan x="62.0" y="37.0">Передать статус</tspan>
+      <tspan x="62.0" y="51.0">Anthropic</tspan>
+    </text>
+  </g>
+  <g id="End_Persona" transform="translate(1672.0 389.0)">
+    <circle cx="18" cy="18" r="18" style="stroke-linecap: round; stroke-linejoin: round; stroke: rgb(34, 36, 42); stroke-width: 4px; fill: white; fill-opacity: 0.95;" />
+  </g>
+  <g id="Note_Quality" transform="translate(1335.0 470.0)">
+    <rect x="0" y="0" width="208" height="64" rx="0" ry="0" style="stroke-linecap: round; stroke-linejoin: round; stroke: none; stroke-width: 2px; fill: none;" />
+    <path d="m 0, 0 m 10,0 l -10,0 l 0,64 l 10,0" style="fill: none; stroke-linecap: round; stroke-linejoin: round; stroke: rgb(34, 36, 42); stroke-width: 2px;" />
+    <text style="font: 12px Arial, sans-serif; fill: #22242a" text-anchor="start">
+      <tspan x="7" y="16">Контрольная выборка включает</tspan>
+      <tspan x="7" y="30">живые селфи, имитации и пары</tspan>
+      <tspan x="7" y="44">лиц одного и разных людей.</tspan>
+    </text>
+  </g>
+  <g id="Start_Anthropic" transform="translate(89.0 795.0)">
+    <circle cx="18" cy="18" r="18" style="stroke-linecap: round; stroke-linejoin: round; stroke: rgb(34, 36, 42); stroke-width: 2px; fill: white; fill-opacity: 0.95;" />
+  </g>
+  <text style="font: 12px Arial, sans-serif; fill: #22242a" text-anchor="middle">
+    <tspan x="107.5" y="851.0">Нужна</tspan>
+    <tspan x="107.5" y="865.0">проверка</tspan>
+    <tspan x="107.5" y="879.0">личности</tspan>
+  </text>
+  <g id="End_Anthropic" transform="translate(1834.0 795.0)">
+    <circle cx="18" cy="18" r="18" style="stroke-linecap: round; stroke-linejoin: round; stroke: rgb(34, 36, 42); stroke-width: 4px; fill: white; fill-opacity: 0.95;" />
+  </g>
+  <g id="Task_Request" transform="translate(196.0 776.0)">
+    <rect x="0" y="0" width="128" height="74" rx="10" ry="10" style="stroke-linecap: round; stroke-linejoin: round; stroke: rgb(34, 36, 42); stroke-width: 2px; fill: white; fill-opacity: 0.95;" />
+    <path d="m 5.984999999999999,4.997999999999999 l 0,14 l 21,0 l 0,-14 z l 10.5,6 l 10.5,-6" style="fill: rgb(34, 36, 42); stroke-linecap: round; stroke-linejoin: round; stroke: white; stroke-width: 1px;" />
+    <text style="font: 12px Arial, sans-serif; fill: #22242a" text-anchor="middle">
+      <tspan x="64.0" y="39.0">Показать ссылку</tspan>
+      <tspan x="64.0" y="53.0">на Persona</tspan>
+    </text>
+  </g>
+  <g id="Catch_PersonaStatus" transform="translate(1442.0 795.0)">
+    <circle cx="18" cy="18" r="18" style="stroke-linecap: round; stroke-linejoin: round; stroke: rgb(34, 36, 42); stroke-width: 1.5px; fill: white; fill-opacity: 0.95;" />
+    <circle cx="18" cy="18" r="15" style="stroke-linecap: round; stroke-linejoin: round; stroke: rgb(34, 36, 42); stroke-width: 1.5px; fill: none;" />
+    <path d="m 8.459999999999999,11.34 l 0,12.6 l 18.900000000000002,0 l 0,-12.6 z l 9.450000000000001,5.4 l 9.450000000000001,-5.4" style="fill: white; stroke-linecap: round; stroke-linejoin: round; stroke: rgb(34, 36, 42); stroke-width: 1px;" />
+  </g>
+  <text style="font: 12px Arial, sans-serif; fill: #22242a" text-anchor="middle">
+    <tspan x="1460.0" y="850.0">Статус Persona</tspan>
+    <tspan x="1460.0" y="864.0">получен</tspan>
+  </text>
+  <g id="Task_Update" transform="translate(1548.0 776.0)">
+    <rect x="0" y="0" width="103" height="74" rx="10" ry="10" style="stroke-linecap: round; stroke-linejoin: round; stroke: rgb(34, 36, 42); stroke-width: 2px; fill: white; fill-opacity: 0.95;" />
+    <circle cx="5" cy="5" r="5" transform="translate(6, 6)" style="stroke-linecap: round; stroke-linejoin: round; stroke: none; stroke-width: 2px; fill: white;" />
+    <path d="m 12,18 v -1.71335 c 0.352326,-0.0705 0.703932,-0.17838 1.047628,-0.32133 0.344416,-0.14465 0.665822,-0.32133 0.966377,-0.52145 l 1.19431,1.18005 1.567487,-1.57688 -1.195028,-1.18014 c 0.403376,-0.61394 0.683079,-1.29908 0.825447,-2.01824 l 1.622133,-0.01 v -2.2196 l -1.636514,0.01 c -0.07333,-0.35153 -0.178319,-0.70024 -0.323564,-1.04372 -0.145244,-0.34406 -0.321407,-0.6644 -0.522735,-0.96217 l 1.131035,-1.13631 -1.583305,-1.56293 -1.129598,1.13589 c -0.614052,-0.40108 -1.302883,-0.68093 -2.022633,-0.82247 l 0.0093,-1.61852 h -2.241173 l 0.0042,1.63124 c -0.353763,0.0736 -0.705369,0.17977 -1.049785,0.32371 -0.344415,0.14437 -0.665102,0.32092 -0.9635006,0.52046 l -1.1698628,-1.15823 -1.5667691,1.5792 1.1684265,1.15669 c -0.4026573,0.61283 -0.68308,1.29797 -0.8247287,2.01713 l -1.6588041,0.003 v 2.22174 l 1.6724648,-0.006 c 0.073327,0.35077 0.1797598,0.70243 0.3242851,1.04472 0.1452428,0.34448 0.3214064,0.6644 0.5227339,0.96066 l -1.1993431,1.19723 1.5840256,1.56011 1.1964668,-1.19348 c 0.6140517,0.40346 1.3028827,0.68232 2.0233517,0.82331 l 7.19e-4,1.69892 h 2.226848 z m 0.221462,-3.9957 c -1.788948,0.7502 -3.8576,-0.0928 -4.6097055,-1.87438 -0.7521065,-1.78321 0.090598,-3.84627 1.8802645,-4.59604 1.78823,-0.74936 3.856881,0.0929 4.608987,1.87437 0.752106,1.78165 -0.0906,3.84612 -1.879546,4.59605 z" style="fill: white; stroke-linecap: round; stroke-linejoin: round; stroke: rgb(34, 36, 42); stroke-width: 1px;" />
+    <circle cx="5" cy="5" r="5" transform="translate(11, 10)" style="stroke-linecap: round; stroke-linejoin: round; stroke: none; stroke-width: 2px; fill: white;" />
+    <path d="m 17,22 v -1.71335 c 0.352326,-0.0705 0.703932,-0.17838 1.047628,-0.32133 0.344416,-0.14465 0.665822,-0.32133 0.966377,-0.52145 l 1.19431,1.18005 1.567487,-1.57688 -1.195028,-1.18014 c 0.403376,-0.61394 0.683079,-1.29908 0.825447,-2.01824 l 1.622133,-0.01 v -2.2196 l -1.636514,0.01 c -0.07333,-0.35153 -0.178319,-0.70024 -0.323564,-1.04372 -0.145244,-0.34406 -0.321407,-0.6644 -0.522735,-0.96217 l 1.131035,-1.13631 -1.583305,-1.56293 -1.129598,1.13589 c -0.614052,-0.40108 -1.302883,-0.68093 -2.022633,-0.82247 l 0.0093,-1.61852 h -2.241173 l 0.0042,1.63124 c -0.353763,0.0736 -0.705369,0.17977 -1.049785,0.32371 -0.344415,0.14437 -0.665102,0.32092 -0.9635006,0.52046 l -1.1698628,-1.15823 -1.5667691,1.5792 1.1684265,1.15669 c -0.4026573,0.61283 -0.68308,1.29797 -0.8247287,2.01713 l -1.6588041,0.003 v 2.22174 l 1.6724648,-0.006 c 0.073327,0.35077 0.1797598,0.70243 0.3242851,1.04472 0.1452428,0.34448 0.3214064,0.6644 0.5227339,0.96066 l -1.1993431,1.19723 1.5840256,1.56011 1.1964668,-1.19348 c 0.6140517,0.40346 1.3028827,0.68232 2.0233517,0.82331 l 7.19e-4,1.69892 h 2.226848 z m 0.221462,-3.9957 c -1.788948,0.7502 -3.8576,-0.0928 -4.6097055,-1.87438 -0.7521065,-1.78321 0.090598,-3.84627 1.8802645,-4.59604 1.78823,-0.74936 3.856881,0.0929 4.608987,1.87437 0.752106,1.78165 -0.0906,3.84612 -1.879546,4.59605 z" style="fill: white; stroke-linecap: round; stroke-linejoin: round; stroke: rgb(34, 36, 42); stroke-width: 1px;" />
+    <text style="font: 12px Arial, sans-serif; fill: #22242a" text-anchor="middle">
+      <tspan x="51.5" y="32.0">Сохранить</tspan>
+      <tspan x="51.5" y="46.0">статус</tspan>
+      <tspan x="51.5" y="60.0">проверки</tspan>
+    </text>
+  </g>
+  <g id="Task_UserStatus" transform="translate(1685.0 776.0)">
+    <rect x="0" y="0" width="90" height="74" rx="10" ry="10" style="stroke-linecap: round; stroke-linejoin: round; stroke: rgb(34, 36, 42); stroke-width: 2px; fill: white; fill-opacity: 0.95;" />
+    <path d="m 5.984999999999999,4.997999999999999 l 0,14 l 21,0 l 0,-14 z l 10.5,6 l 10.5,-6" style="fill: rgb(34, 36, 42); stroke-linecap: round; stroke-linejoin: round; stroke: white; stroke-width: 1px;" />
+    <text style="font: 12px Arial, sans-serif; fill: #22242a" text-anchor="middle">
+      <tspan x="45.0" y="39.0">Сообщить</tspan>
+      <tspan x="45.0" y="53.0">результат</tspan>
+    </text>
+  </g>
+</svg>
